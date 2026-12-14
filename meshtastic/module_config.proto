@@ -971,6 +971,9 @@ message ModuleConfig {
       description: "Display air quality measurements on device"
       since_firmware: "2.7.18"
     }];
+
+    // Temperature offset in Celsius applied to local environment telemetry.
+    float environment_temperature_offset_c = 16;
   }
 
   /*
